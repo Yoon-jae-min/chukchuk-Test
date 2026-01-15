@@ -1,11 +1,11 @@
 interface SearchBarProps {
   value: string;
   onChange: (value: string) => void;
-  resultCount?: number;
+  // resultCount?: number;
   compact?: boolean;
 }
 
-export default function SearchBar({ value, onChange, resultCount, compact = false }: SearchBarProps) {
+export default function SearchBar({ value, onChange, compact = false }: SearchBarProps) {
   if (compact) {
     return (
       <div className="relative flex-1 max-w-xs ml-4">
@@ -109,11 +109,11 @@ export default function SearchBar({ value, onChange, resultCount, compact = fals
           </button>
         )}
       </div>
-      {value && resultCount !== undefined && (
+      {/* {value && resultCount !== undefined && (
         <div className="mt-2 text-sm text-gray-600">
           <span className="font-semibold text-orange-600">{resultCount}개</span>의 상품을 찾았습니다
         </div>
-      )}
+      )} */}
     </div>
   );
 }
